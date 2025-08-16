@@ -1,0 +1,39 @@
+Here’s the **updated Role-Based Functional Mapping** table with all the new features included (cash/online payment logic, menu ratings, preview page enhancements, etc.):
+
+---
+
+### ✅ **Updated Role-Based Functional Mapping**
+
+| **Feature / Functionality**                      | **Manager** | **Head Chef** | **Employee (Waiter)** | **Customer** |
+| ------------------------------------------------ | ----------- | ------------- | --------------------- | ------------ |
+| Registration & Login                             | ✅           | ✅             | ✅                     | ✅            |
+| View Dashboard                                   | ✅           | ✅             | ✅                     | ✅            |
+| Add / Edit / Delete Menu Items                   | ✅           | ❌             | ❌                     | ❌            |
+| Set Daily Discount                               | ✅           | ❌             | ❌                     | ❌            |
+| Configure Loyalty Discount                       | ✅           | ❌             | ❌                     | ❌            |
+| View Customer Bills & History                    | ✅           | ❌             | ❌                     | ✅ (own only) |
+| View & Edit Table Layout                         | ✅           | ❌             | ❌                     | ❌            |
+| Monitor Live Orders                              | ✅           | ✅             | ✅                     | ✅ (own only) |
+| View Today’s Revenue                             | ✅           | ✅             | ❌                     | ❌            |
+| View Order History                               | ✅           | ✅             | ❌                     | ✅ (own only) |
+| Watch Kitchen Live Stream                        | ✅           | ✅             | ✅                     | ✅            |
+| Report Grocery / Utensil Issues                  | ❌           | ✅             | ❌                     | ❌            |
+| Receive Inventory Alerts                         | ✅           | ❌             | ❌                     | ❌            |
+| Assign Orders / Serve Orders                     | ❌           | ❌             | ✅                     | ❌            |
+| Change Order Status (Preparing → Ready)          | ❌           | ✅             | ❌                     | ❌            |
+| Place Order                                      | ❌           | ❌             | ❌                     | ✅            |
+| Choose Payment Method (Cash / Online)            | ❌           | ❌             | ❌                     | ✅            |
+| Pay Online & Rate Restaurant                     | ❌           | ❌             | ❌                     | ✅            |
+| Pay by Cash → Waiter marks paid                  | ❌           | ❌             | ✅                     | ✅            |
+| Waiter sees unpaid tables and marks them as paid | ✅           | ❌             | ✅                     | ❌            |
+| Rate Menu Items after order                      | ✅ (view)    | ❌             | ❌                     | ✅            |
+| Show Menu Item Ratings in Preview                | ✅           | ✅             | ✅                     | ✅            |
+| Show Number of Customers per Item in Preview     | ✅           | ✅             | ✅                     | ✅            |
+| Logout after payment & rating                    | ❌           | ❌             | ❌                     | ✅            |
+| Track Loyalty Points / Visit Count               | ✅           | ❌             | ❌                     | ✅            |
+| Book a Table                                     | ✅           | ❌             | ❌                     | ✅            |
+| View Attendance of Employees                     | ✅           | ❌             | ❌                     | ❌            |
+| View Assigned Tables                             | ❌           | ❌             | ✅                     | ❌            |
+| View Inventory Status / Shortages                | ✅           | ✅             | ❌                     | ❌            |
+
+---

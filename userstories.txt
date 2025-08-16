@@ -1,0 +1,75 @@
+Here is your **🔁 Final, Updated User Story List** for your full-stack restaurant management system (MERN stack), including **all roles, features, and new additions** (like kitchen livestream, discounts, inventory alerts, and order histories).
+
+---
+
+## ✅ Complete User Stories – Restaurant Management System
+
+---
+
+### 👨‍💼 Manager
+
+* I want to **register and log in securely**.
+* I want to **add/edit/delete menu items**.
+* I want to **manage tables (create/edit/remove)**.
+* I want to **track employee attendance**.
+* I want to **monitor real-time customer orders**.
+* I want to **assign tables/orders to employees**.
+* I want to **receive grocery/utensil shortage alerts from the head chef**.
+* I want to **watch a live stream of the kitchen** to monitor operations.
+* I want to **view today’s order summary**.
+* I want to **view today’s revenue**.
+* I want to **view historical order and revenue data**.
+* I want to **set a discount for the day (e.g., 10%)**.
+* I want to **set up a loyalty discount for repeat customers (e.g., 5% on every 5th visit)**.
+
+---
+
+### 👨‍🍳 Head Chef
+
+* I want to **register and log in securely**.
+* I want to **see live incoming orders with details**.
+* I want to **mark orders as 'Ready'**.
+* I want to **see detailed food item info per order**.
+* I want to **report grocery and utensil issues to the manager**.
+* I want to **view today’s order summary and counts**.
+* I want to **view today's revenue to assess food output**.
+* I want to **view historical kitchen order data**.
+
+---
+
+### 👨‍🍽️ Employees / Waiters
+
+* I want to **register and log in securely**.
+* I want to **see orders that are ready to serve**.
+* I want to **mark orders as 'Served'**.
+* I want to **view which tables are assigned to me**.
+
+---
+
+### 🧑‍💻 Customers
+
+* I want to **register and log in**.
+* I want to **browse the menu and see prices, descriptions, and images**.
+* I want to **place an order with quantity and item customization**.
+* I want to **track order status in real-time**.
+* I want to **book a table**.
+* I want to **watch the kitchen via a live stream**.
+* I want to **pay online or in person**.
+* I want to **view my past orders and bills**.
+* I want to **see loyalty reward progress and applied discounts**.
+
+---
+
+### 🧩 System-Wide Features
+
+* Role-based access (Manager, Chef, Employee, Customer)
+* Secure authentication (JWT or OAuth)
+* Error handling and validation across forms
+* Live order status updates (WebSocket / polling)
+* Kitchen live stream module (via WebRTC or RTSP)
+* Real-time dashboard for all users
+* Notification system (order updates, inventory alerts, discounts)
+* Discount engine (daily and loyalty discounts)
+
+---
+

@@ -1,0 +1,80 @@
+Here’s the **complete Use Case list** based on your updated user stories and features. These describe **who does what** in the system and what kind of **interactions** each user has.
+
+---
+
+## 📌 Use Case List for Restaurant Management System
+
+---
+
+### 👨‍💼 **Manager Use Cases**
+
+| Use Case                   | Description                                                |
+| -------------------------- | ---------------------------------------------------------- |
+| Register/Login             | Securely access the manager dashboard.                     |
+| Manage Menu                | Add, edit, or delete items from the menu.                  |
+| Manage Tables              | Add, remove, or modify table arrangements.                 |
+| Monitor Orders             | View live and historical order data.                       |
+| Track Employee Attendance  | View login times and working hours of employees.           |
+| View Order Summary         | View current and past order statistics.                    |
+| View Revenue               | Get revenue breakdown for today and historical days.       |
+| Watch Kitchen Live Stream  | Monitor kitchen activities in real-time.                   |
+| Receive Alerts             | View groceries/utensil shortage alerts from the head chef. |
+| Set Daily Discount         | Define a percentage discount for the current day.          |
+| Configure Loyalty Discount | Set loyalty rules like 5% discount on every 5th visit.     |
+
+---
+
+### 👨‍🍳 **Head Chef Use Cases**
+
+| Use Case               | Description                                            |
+| ---------------------- | ------------------------------------------------------ |
+| Register/Login         | Secure login to access chef dashboard.                 |
+| View Orders            | See all active orders and their status.                |
+| Update Order Status    | Mark order as “preparing” or “ready”.                  |
+| View Item Details      | See the details (quantity, ingredients) of each order. |
+| Report Inventory Issue | Notify manager about grocery or utensil shortage.      |
+| View Order Summary     | Check number of dishes/orders handled today.           |
+| View Revenue           | Monitor how many orders contributed to total earnings. |
+| View Order History     | Analyze trends or recurring high-demand dishes.        |
+
+---
+
+### 👨‍🍽️ **Employee/Waiter Use Cases**
+
+| Use Case             | Description                                                   |
+| -------------------- | ------------------------------------------------------------- |
+| Register/Login       | Sign up or log in securely to dashboard.                      |
+| View Assigned Tables | See tables assigned to the employee.                          |
+| Serve Orders         | Get notifications when orders are ready, mark them as served. |
+| Track Orders         | View order flow for each assigned table.                      |
+
+---
+
+### 🧑‍💻 **Customer Use Cases**
+
+| Use Case              | Description                                                 |
+| --------------------- | ----------------------------------------------------------- |
+| Register/Login        | Create account or sign in securely.                         |
+| Browse Menu           | View food items, prices, and descriptions.                  |
+| Place Order           | Select dishes, add to cart, and confirm order.              |
+| Track Order           | Check live order status (placed, preparing, ready, served). |
+| Watch Live Kitchen    | View live feed from kitchen to build trust.                 |
+| Make Payment          | Choose between online payment or cash.                      |
+| View Bills            | Access previous order invoices and history.                 |
+| View Loyalty Progress | Track number of visits and discount eligibility.            |
+| Book a Table          | Reserve a table in advance.                                 |
+
+---
+
+## ✅ Bonus: System Use Cases
+
+| Use Case            | Description                                        |
+| ------------------- | -------------------------------------------------- |
+| Role-based Access   | Restrict or allow access based on user roles.      |
+| Real-time Updates   | Provide live updates using WebSocket or polling.   |
+| Notification Engine | Push status updates, alerts, and offers to users.  |
+| Discount Engine     | Apply daily and loyalty discounts during checkout. |
+| Data Validation     | Enforce input rules across all forms and APIs.     |
+
+---
+

@@ -1,0 +1,4 @@
+npm config list
+npm config set proxy Link
+npm config set https-proxy
+npx create-vite@latest

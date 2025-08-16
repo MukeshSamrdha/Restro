@@ -1,0 +1,53 @@
+Task,Status
+Status:Backlog,TO DO,In Progress,TESTING/REVIEW,DONE
+
+Write detailed user stories (1 per role),DONE
+List all pages/components,DONE
+Finalize tech stack and tools,DONE
+Git hub Initilize! PENDING
+Create ER Diagram,Backlog
+Define all API endpoints with methods and payloads,Backlog
+Setup Node.js project + Express + MongoDB connection,DONE
+Create model: User,Backlog
+Create model: MenuItem,Backlog
+Create model: Order / OrderItem,Backlog
+Create model: Table,Backlog
+Create model: Attendance,Backlog
+Create model: Payment,Backlog
+Create model: Manager,DONE
+Create model: Chef,Backlog
+Create model: Employee,Backlog
+Implement role-based JWT Auth,Backlog
+Build CRUD APIs for: Menu items,Backlog
+Build CRUD APIs for: Orders,Backlog
+Build CRUD APIs for: Tables,Backlog
+Build CRUD APIs for: Attendance,Backlog
+Test APIs with Postman,Backlog
+Setup React with Vite or CRA,Backlog
+Install TailwindCSS or MUI,Backlog
+"Setup Router with pages: Preview, About Us, Contact Us, Login, Register, Dashboards",Backlog
+Setup Axios and API base config,Backlog
+Create manager dashboard layout,Backlog
+CRUD: Menu Items,Backlog
+CRUD: Tables,Backlog
+View: Employee Attendance,Backlog
+View: Order Monitor,Backlog
+Show Menu List (grouped by category),Backlog
+Cart + Place Order,Backlog
+Order status tracking page,Backlog
+Table booking form,Backlog
+Payment integration (test gateway),Backlog
+Head Chef: View New Orders,Backlog
+Head Chef: Change status to Ready,Backlog
+Waiter: View Ready Orders,Backlog
+Waiter: Mark orders as Served,Backlog
+Waiter: View current occupied tables,Backlog
+Test all API integrations,Backlog
+Role-based navigation and page protection,Backlog
+Error handling (toasts / alerts),Backlog
+Final UI tweaks,Backlog
+Host backend on Render/Railway,Backlog
+Host frontend on Netlify/Vercel,Backlog
+Setup environment variables,Backlog
+Final end-to-end testing,Backlog
+Create README and usage instructions,Backlog

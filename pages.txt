@@ -1,0 +1,88 @@
+Here’s the **Pages List grouped by each User Role** for your Restaurant Management System using the MUNStack (MongoDB, Node.js, React, Express):
+
+---
+
+### 👨‍💼 Manager Pages
+
+| **Page Name**            | **Purpose**                                                   |
+| ------------------------ | ------------------------------------------------------------- |
+| `ManagerLogin.jsx`       | Login form for manager                                        |
+| `ManagerDashboard.jsx`   | Overview of restaurant metrics (revenue, active orders, etc.) |
+| `ManageTables.jsx`       | Add/Edit/Delete tables and layout                             |
+| `ManageMenu.jsx`         | CRUD operations for menu items                                |
+| `EmployeeAttendance.jsx` | View and track employee attendance                            |
+| `ViewOrders.jsx`         | Monitor live and past orders                                  |
+| `OrderHistory.jsx`       | Detailed history of all completed orders                      |
+| `RevenueReport.jsx`      | Today's and historical revenue analytics                      |
+| `SetDiscounts.jsx`       | Configure daily and loyalty discounts                         |
+| `InventoryAlerts.jsx`    | View alerts from chef about grocery/utensil shortages         |
+| `LiveStreamView.jsx`     | View live video feed from kitchen                             |
+| `CustomerBills.jsx`      | View individual customer order history and loyalty visits     |
+| `PreviewMenuStats.jsx`   | Menu preview with item ratings and popularity                 |
+| `Settings.jsx`           | Profile, logout, preferences, etc.                            |
+
+---
+
+### 👨‍🍳 Head Chef Pages
+
+| **Page Name**               | **Purpose**                               |
+| --------------------------- | ----------------------------------------- |
+| `ChefLogin.jsx`             | Login for chef                            |
+| `ChefDashboard.jsx`         | View incoming and prepared orders         |
+| `OrderQueue.jsx`            | List of current orders to prepare         |
+| `MarkReady.jsx`             | Update status of food as ready            |
+| `ReportInventoryIssues.jsx` | Report grocery/utensil shortages          |
+| `LiveStreamControl.jsx`     | Enable/disable camera stream              |
+| `ViewRevenue.jsx`           | Daily revenue and order count (read-only) |
+| `OrderHistoryChefView.jsx`  | View history of completed orders          |
+| `PreviewMenuChefView.jsx`   | View item popularity and ratings          |
+| `Settings.jsx`              | Profile, logout, preferences, etc.        |
+
+---
+
+### 👨‍🍽️ Employee (Waiter) Pages
+
+| **Page Name**           | **Purpose**                                 |
+| ----------------------- | ------------------------------------------- |
+| `EmployeeLogin.jsx`     | Login for employees                         |
+| `WaiterDashboard.jsx`   | View assigned tables and live orders        |
+| `ServeOrders.jsx`       | Mark food as served to customers            |
+| `CashPaymentStatus.jsx` | Mark table as paid if customer pays by cash |
+| `TableStatus.jsx`       | View and update table occupancy             |
+| `AttendanceForm.jsx`    | Submit attendance / punch in                |
+| `LiveStreamView.jsx`    | Monitor kitchen feed (read-only)            |
+| `Settings.jsx`          | Profile, logout, preferences, etc.          |
+
+---
+
+### 🧑‍🍽️ Customer Pages
+
+| **Page Name**                 | **Purpose**                                    |
+| ----------------------------- | ---------------------------------------------- |
+| `CustomerSignup.jsx`          | New user registration                          |
+| `CustomerLogin.jsx`           | Login for existing users                       |
+| `MenuBrowse.jsx`              | View and select menu items                     |
+| `PlaceOrder.jsx`              | Customize and confirm orders                   |
+| `PaymentMethod.jsx`           | Choose between Cash or Online                  |
+| `OnlinePayment.jsx`           | Handle online payment (e.g., Stripe, Razorpay) |
+| `CashPaymentConfirmation.jsx` | Alert that waiter will collect cash            |
+| `RateOrder.jsx`               | Rate the menu items post-payment               |
+| `OrderHistory.jsx`            | View past orders and bills                     |
+| `LoyaltyTracker.jsx`          | Track visit count and loyalty discounts        |
+| `LiveKitchenView.jsx`         | Optional view into kitchen stream              |
+| `Logout.jsx`                  | Securely end session                           |
+
+---
+
+### 🌐 Public Pages (Shared / Unauthenticated)
+
+| **Page Name**     | **Purpose**                                  |
+| ----------------- | -------------------------------------------- |
+| `LandingPage.jsx` | Homepage with preview of the restaurant      |
+| `PreviewMenu.jsx` | Public menu with ratings and customer counts |
+| `AboutUs.jsx`     | Info about the restaurant and team           |
+| `ContactUs.jsx`   | Contact details and feedback form            |
+| `404Page.jsx`     | Fallback for non-existent routes             |
+
+---
+
